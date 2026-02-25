@@ -13,9 +13,9 @@ Large Scale Data Handling: Mounted Google Drive to Google Colab to process 42,00
 
 Data Integrity: Filtered for "Clean" titles and 2010+ model years to remove "Classic Car" and "Salvage" price outliers.
 
-Key Findings
-The "Enthusiast Premium": The Ford Mustang showed the highest "Manual Tax" (~$6,000), likely due to manual gearboxes being concentrated in higher-performance trims (GT).
+### Key Findings
+- **Enthusiast Premium:** The Ford Mustang showed the highest "Manual Tax" (~$6,000).
+- **Market Identity:** The Subaru WRX maintained a clear manual premium (~$2,800).
+- **The Pattern Break:** The Nissan 370z showed nearly zero price difference (<$100).
 
-Identity Matters: The Subaru WRX maintained a clear manual premium (~$2,800), aligning with its rally-inspired enthusiast market.
-
-The Pattern Break: The Nissan 370z showed nearly zero price difference ( <$100), suggesting that for dedicated sports cars, the base value remains high regardless of the transmission.
+📖 **Read the full analysis on [Medium](https://medium.com/@emejia13/does-driving-stick-make-your-car-worth-more-analyzing-the-manual-premium-30e643021aee)**
