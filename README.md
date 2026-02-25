@@ -1,17 +1,16 @@
-Vehicle Transmission "Manual Tax" Analysis
-Analyzed the price discrepancy between manual and automatic transmissions for modern enthusiast cars (2010–2023) using Python and the Craigslist used vehicle dataset.
+# Vehicle Transmission "Manual Tax" Analysis
 
-Key Questions
-Does a "Manual Tax" exist? Do manual cars command a significant price premium over identical automatic models?
+Analyzed the price discrepancy between manual and automatic transmissions for modern enthusiast cars (2010–2023) using Python and a 42,000+ row Craigslist dataset.
 
-Is the premium universal? Does the price gap fluctuate based on the specific car model and its "enthusiast" identity?
+### Key Questions
+- **Does a "Manual Tax" exist?** Do manual cars command a significant price premium over identical automatic models?
+- **Is the premium universal?** Does the price gap fluctuate based on the specific car model and its "enthusiast" identity?
 
-Tools & Methods
-Python (pandas, matplotlib, seaborn): Data cleaning, filtering, and multi-variable visualization.
-
-Large Scale Data Handling: Mounted Google Drive to Google Colab to process 42,000+ rows of raw data.
-
-Data Integrity: Filtered for "Clean" titles and 2010+ model years to remove "Classic Car" and "Salvage" price outliers.
+### Tools
+- **Python (pandas, matplotlib, seaborn)**
+- **Google Colab & Drive** (Handling large-scale CSV files/mounting drive)
+- **Data Cleaning** (Filtering by `title_status`, `year`, and specific models)
+- **Data Visualization** (Grouped bar charts and statistical tables)
 
 ### Key Findings
 - **Enthusiast Premium:** The Ford Mustang showed the highest "Manual Tax" (~$6,000).
